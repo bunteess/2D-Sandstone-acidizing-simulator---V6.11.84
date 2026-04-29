@@ -1,0 +1,2 @@
+Acid_Type,Injection_Rate_m3_s,Init_HF_M,Init_HCl_M,Init_Skin,Final_PIR,Init_PI,Final_PI,Max_Porosity_Change,Wall_Time_s
+mud_acid,0.015,1.5,3.5,5.0,1.021483826108642,1.0160396296326765e-09,1.037868048355194e-09,0.010525975392739945,238.61820030212402

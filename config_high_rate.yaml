@@ -1,0 +1,98 @@
+acid:
+  C_HCl_init: 3.5
+  C_HF_init: 1.5
+  C_Organic_init: 0.0
+  Q_injection: 0.015
+  T_inj: 40.0
+  acid_type: mud_acid
+  system: custom
+grid:
+  H: 5.0
+  Nr: 60
+  Nz: 40
+  r_e: 2.0
+  r_w: 0.1
+kinetics:
+  calcite:
+    Ea: 41000.0
+    k0: 100.0
+    n: 0.6
+  dolomite:
+    Ea: 50000.0
+    k0: 5000.0
+    n: 0.5
+  feldspar:
+    Ea: 55000.0
+    k0: 250000.0
+    n: 1.0
+  kaolinite:
+    Ea: 60000.0
+    k0: 50000.0
+    n: 1.0
+  quartz:
+    Ea: 75000.0
+    k0: 10000.0
+    n: 1.0
+mineral_props:
+  A0_calcite: 1000.0
+  A0_dolomite: 2000.0
+  A0_feldspar: 10000.0
+  A0_kaolinite: 50000.0
+  A0_quartz: 5000.0
+  M_calcite: 0.1001
+  M_dolomite: 0.1844
+  M_feldspar: 0.2783
+  M_kaolinite: 0.2582
+  M_quartz: 0.0601
+  rho_calcite: 2710.0
+  rho_dolomite: 2840.0
+  rho_feldspar: 2560.0
+  rho_kaolinite: 2600.0
+  rho_quartz: 2650.0
+minerals:
+  V_calcite: 0.05
+  V_dolomite: 0.0
+  V_feldspar: 0.1
+  V_inert: 0.0
+  V_kaolinite: 0.05
+  V_quartz: 0.65
+output:
+  animate: true
+  save_format: npz
+petrophysics:
+  combined_weight: 0.5
+  perm_model: combined
+  power_n: 8.0
+reservoir:
+  P_res: 400.0
+  T_res: 70.0
+  heterogeneous: true
+  k_0: 100.0
+  k_anisotropy: 0.1
+  k_corr_r: 0.1
+  k_corr_z: 0.5
+  k_std_log: 1.0
+  phi_0: 0.15
+  random_seed: 42
+simulation:
+  dt_initial: 1.0
+  dt_max: 30.0
+  output_interval: 15.0
+  scale: near-wellbore
+  t_total: 60.0
+transport:
+  CFL_number: 0.4
+  D_mol_AlF: 1.0e-09
+  D_mol_Ca: 8.0e-10
+  D_mol_H2SiF6: 1.0e-09
+  D_mol_HCl: 3.5e-09
+  D_mol_HF: 1.0e-09
+  D_mol_Organic: 1.5e-09
+well:
+  P_w_min: 150.0
+  skin_initial: 5.0
+  well_control: rate
+wormhole:
+  Pe_threshold: 0.5
+  WI_threshold: 0.3
+  k_max_factor: 1000.0
